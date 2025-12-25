@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Feliz Navidad 🎄</title>
+  <style>
+    :root { --bg1:#0b1b2b; --bg2:#1b3a57; --card:#ffffff10; --text:#f7f7f7; }
+    * { box-sizing: border-box; }
+    body{
+      margin:0; min-height:100vh; display:grid; place-items:center;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+      background: radial-gradient(1000px 600px at 20% 10%, #2b6b8a 0%, transparent 60%),
+                  radial-gradient(900px 500px at 80% 0%, #8a2b5c 0%, transparent 55%),
+                  linear-gradient(135deg, var(--bg1), var(--bg2));
+      color: var(--text);
+      padding: 24px;
+    }
+    .card{
+      width:min(680px, 100%);
+      background: linear-gradient(180deg, #ffffff18, #ffffff08);
+      border: 1px solid #ffffff22;
+      border-radius: 24px;
+      padding: 28px 26px;
+      box-shadow: 0 20px 60px #00000055;
+      position: relative;
+      overflow: hidden;
+    }
+    .sparkle{
+      position:absolute; inset:-60px;
+      background:
+        radial-gradient(circle at 20% 30%, #ffffff55 0 2px, transparent 3px),
+        radial-gradient(circle at 70% 20%, #ffffff44 0 2px, transparent 3px),
+        radial-gradient(circle at 40% 70%, #ffffff33 0 2px, transparent 3px),
+        radial-gradient(circle at 80% 75%, #ffffff33 0 2px, transparent 3px);
+      filter: blur(.2px);
+      opacity:.7;
+      pointer-events:none;
+      animation: twinkle 4s ease-in-out infinite alternate;
+    }
+    @keyframes twinkle { from { transform: translateY(0); opacity:.55; } to { transform: translateY(10px); opacity:.85; } }
+
+    h1{
+      margin: 0 0 10px 0;
+      font-size: clamp(34px, 5vw, 52px);
+      letter-spacing: .5px;
+    }
+    .subtitle{
+      margin: 0 0 18px 0;
+      font-size: clamp(16px, 2.2vw, 20px);
+      opacity: .95;
+      line-height: 1.4;
+    }
+    .gift{
+      margin-top: 14px;
+      background: #ffffff14;
+      border: 1px solid #ffffff22;
+      border-radius: 18px;
+      padding: 18px;
+    }
+    .amount{
+      font-size: clamp(28px, 4vw, 40px);
+      font-weight: 800;
+      margin: 0;
+    }
+    .note{
+      margin: 8px 0 0 0;
+      font-size: 16px;
+      opacity: .95;
+      line-height: 1.5;
+    }
+    .footer{
+      margin-top: 18px;
+      opacity: .9;
+      font-size: 14px;
+    }
+    .tag{
+      display:inline-block;
+      padding: 8px 12px;
+      border-radius: 999px;
+      background:#ffffff14;
+      border:1px solid #ffffff22;
+      margin-top: 10px;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+  <main class="card" role="main">
+    <div class="sparkle"></div>
+
+    <h1>Feliz Navidad, hermana 🎄✨</h1>
+    <p class="subtitle">
+      Gracias por ser una bendición en mi vida. Te deseo una Navidad llena de amor, paz y muchas sonrisas.
+    </p>
+
+    <section class="gift" aria-label="Regalo">
+      <p class="amount">🎁 Tu regalo: $50</p>
+      <p class="note">
+        Para que te compres <strong>cualquier cosa que tú quieras online</strong>.
+        Tú eliges lo que te haga feliz 😄
+      </p>
+      <div class="tag">Con cariño: David ❤️</div>
+    </section>
+
+    <div class="footer">
+      P.D.: Si quieres, me dices qué escogiste pa’ celebrar contigo 😌
+    </div>
+  </main>
+</body>
+</html>
